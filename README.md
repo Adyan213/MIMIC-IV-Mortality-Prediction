@@ -8,8 +8,8 @@ A clinical machine learning pipeline for predicting in-hospital mortality of ICU
 
 ## Notebooks
 
-- [Classifier notebook](notebooks/mimic-iv-mortality-prediction.ipynb)
-- [Survival analysis notebook](notebooks/MIMIC_IV_Survival_Analysis.ipynb)
+- [Classifier notebook](Notebooks/mimic-iv-mortality-prediction.ipynb)
+- [Survival analysis notebook](Notebooks/MIMIC_IV_Survival_Analysis.ipynb)
 
 ## Pipeline
 
